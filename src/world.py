@@ -536,7 +536,7 @@ def search_room(room, player, items_db):
             print(paint("⚠️ Осторожно! Ловушка сработала прямо в ваших руках!", COLOR_RED))
             return trigger_trap(room, player, items_db)
 
-    # Потом — секретные проходы
+    # Потом — секретные проходы.
     if room.get("secret_exit") and not room.get("secret_found"):
         room["secret_found"] = True
         player["secrets_found"] = player.get("secrets_found", 0) + 1  # НОВОЕ
